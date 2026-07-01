@@ -33,6 +33,8 @@ public class Libro {
     }
 
     public void mostrarDetalles() {
+        System.out.println("  ");
+        System.out.println("--------------------------");
         System.out.println("Informacion acerca del libro:");
         System.out.println("Titulo: " + titulo + ", Autor: " + autor + ", ISBN: " + isbn + ", Copias disponibles: " + copiasDisponibles);
         System.out.println("--------------------------");

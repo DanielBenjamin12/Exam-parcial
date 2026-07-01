@@ -34,6 +34,8 @@ public class Prestamo {
     }
 
     public void mostrarDetalles() {
+        System.out.println("  ");
+        System.out.println("--------------------------");
         System.out.println("Informacion acerca del prestamo:");
         System.out.println("Libro: " + libroPrestado.getTitulo());
         System.out.println("Usuario: " + usuarioQuePresta.getNombre());

@@ -27,6 +27,8 @@ public class Usuario {
     }
 
     public void mostrarDetalles() {
+        System.out.println("  ");
+        System.out.println("--------------------------");
         System.out.println("Informacion acerca del usuario:");
         System.out.println("Nombre: " + nombre);
         System.out.println("ID: " + idUsuario);
